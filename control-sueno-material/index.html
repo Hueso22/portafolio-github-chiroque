@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Control Sueño</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/icon?family=Material+Icons" rel="stylesheet">
+    <link rel="stylesheet" href="css/sueños.css">
+</head>
+<body>
+    <header class="md-top-app-bar">
+        <div class="md-top-app-bar__row">
+            <section class="md-top-app-bar__section">
+                <span class="material-icons icon-margin">bedtime</span>
+                <span class="md-top-app-bar__title">Control Sueño</span>
+            </section>
+        </div>
+    </header>
+    <main class="main-container">
+        <div class="md-card">
+            <div class="md-card__content">
+                <h2 class="md-typography--headline5">Registrar Descanso</h2>
+                <p class="md-typography--body2">Ingresa las horas calculadas de tu último ciclo de sueño.</p>
+                <div class="input-group">
+                    <label for="hours-input" class="md-typography--caption">Horas dormidas:</label>
+                    <input type="number" id="hours-input" min="0" max="24" placeholder="Ej. 8" class="md-text-field">
+                </div>
+                <button id="btn-save" class="md-button">
+                    <span class="material-icons">add</span>
+                    <span class="md-button__label">Guardar Registro</span>
+                </button>
+            </div>
+        </div>
+        <div class="md-card margin-top">
+            <div class="md-card__content">
+                <h2 class="md-typography--headline5">Historial de Registros</h2>
+                <ul id="log-list" class="md-list">
+                    <li class="md-list-item text-muted">No hay registros guardados aún.</li>
+                </ul>
+            </div>
+        </div>
+    </main>
+    <script src="js/app.js"></script>
+</body>
+</html>
